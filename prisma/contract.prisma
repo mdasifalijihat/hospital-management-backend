@@ -1,0 +1,27 @@
+// use prisma-8
+
+capabilities {
+  +postgres15
+  +postgresDriver
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique
+  username  String?
+  name      String?
+  phone     String?
+  posts     Post[]
+  createdAt DateTime(as: string) @default(now())
+  updatedAt DateTime(as: string) @onCreate(now()) @onUpdate(now())
+}
+
+model Post {
+  id        Int      @id @default(autoincrement())
+  title     String
+  content   String?
+  author    User     @relation(fields: [authorId], references: [id])
+  authorId  Int
+  createdAt DateTime(as: string) @default(now())
+  updatedAt DateTime(as: string) @onCreate(now()) @onUpdate(now())
+}

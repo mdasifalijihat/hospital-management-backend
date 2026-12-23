@@ -1,14 +1,14 @@
 {
   "compilerOptions": {
     /* File Layout */
-    "rootDir": "./src",
+    "rootDir": ".",
     "outDir": "./dist",
 
     /* Environment & Module Settings */
     "target": "es2024",
     "lib": ["es2024"],
-    "module": "nodenext",
-    "moduleResolution": "nodenext",
+    "module": "preserve",
+    "moduleResolution": "bundler",
     "types": ["node"],
 
     /* Strict Type-Checking & Safety */
@@ -26,8 +26,9 @@
     "forceConsistentCasingInFileNames": true,
 
     /* Build & Debugging */
-    "sourceMap": true
+    "sourceMap": true,
+    "resolveJsonModule": true
   },
-  "include": ["src/**/*"],
+  "include": ["src/**/*", "prisma/**/*.ts", "prisma.config.ts"],
   "exclude": ["node_modules", "dist"]
 }
