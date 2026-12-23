@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# TypeScript & Build Outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Environment Variables 
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage & Testing
+coverage/
+.nyc_output/
+
+# IDE & Editor Folders
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+
+# Temporary & Cache Files
+tmp/
+temp/
+.cache/
